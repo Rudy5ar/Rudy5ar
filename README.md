@@ -10,7 +10,7 @@ Most of what I build exists because something annoyed me, I wanted it fixed, and
 
 **Live:** [Fog of War](https://fogofwar-esports.vercel.app/) · [Warframe Market](https://warframe-market-stocks.vercel.app) · [WoW Ledger](https://wow-forever-ledger.vercel.app) · [Apartment Hunter](https://github.com/Rudy5ar/apartment-hunting)
 
-**Personal AI hub:** cross-device skills, hooks, MCP tools, repo graph index (~40% fewer tokens), and a scheduled Azure DevOps bug watcher running headless agents on isolated branches.
+**Personal AI hub:** cross-device skills, hooks, MCP tools, repo graph index, and a scheduled Azure DevOps bug watcher running headless agents on isolated branches.
 
 <sub>Off the clock: games (clearly), Master's in IT, and weekend detours into new dev tools.</sub>
 
